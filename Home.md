@@ -1,6 +1,6 @@
 # `fs2rust` Project Wiki
 
-Welcome to the official documentation hub for **`fs2rust` (`v0.1.0`)** — a **24-tool pure-Rust filesystem search, hashing & shortcut suite (`search`), NTFS/ADS/USN/SMART & ETW storage telemetry suite (`ntfs`), and structured CSV/diff/GetNir/EXIF/HTML/vCard data suite (`data`)**, exposing **32 policy-gated MCP endpoints (`24` read-only + `8` mutating actions)** alongside Dual Native GUIs (`fs2rust-win32` & `fs2rust-iced`).
+Welcome to the official documentation hub for **`fs2rust` (`v0.1.0`)** — a **24-tool pure-Rust filesystem search, hashing & shortcut suite (`search`), NTFS/ADS/USN/SMART & ETW storage telemetry suite (`ntfs`), and structured CSV/diff/GuapQuery/EXIF/HTML/vCard data suite (`data`)**, exposing **32 policy-gated MCP endpoints (`24` read-only + `8` mutating actions)** alongside Dual Native GUIs (`fs2rust-win32` & `fs2rust-iced`).
 
 - **Repository:** <https://github.com/adpaolucci/fs2rust>
 - **Ecosystem Hub:** <https://fs2rust.guap.ca>
@@ -13,7 +13,7 @@ Welcome to the official documentation hub for **`fs2rust` (`v0.1.0`)** — a **2
 
 1. **Cross-Platform Pure-Rust File, Hash, EXIF & Data Parsers (`search` + `data`):** Both `fs2rust-search` and `fs2rust-data` enforce `#![forbid(unsafe_code)]`, parsing `[MS-SHLLINK]` `.lnk`, multi-algorithm single-pass hashes (`MD5`/`SHA-1`/`SHA-256`/`SHA-512`/`CRC32`), JPEG/TIFF EXIF + GPS IFDs, HTML-to-text, vCard/LDIF/CSV contacts, and `TableTextCompare` diffs natively on Windows, Linux, and macOS.
 2. **Deep NTFS & Storage Telemetry (`ntfs`):** Inspect logical drives, `IOCTL_DISK_PERFORMANCE` counters, ETW `Kernel-File` activity/error streams, `ReadDirectoryChangesW` folder deltas, ATA S.M.A.R.T. & NVMe Health Log Page `0x02`, Alternate Data Streams (`$MFT`/`FindFirstStreamW`), reparse points/hardlinks, Windows `IPropertyStore`, and `$UsnJrnl:$J` (`USN_RECORD_V2`/`V3`).
-3. **Policy-Gated Filesystem Mutations (`8` Actions):** `bulk_file_changer_apply`, `folder_time_update_apply`, `shortcuts_man_fix_target`, `shortcuts_man_delete` (`only_if_broken = true` default guard), `drive_letter_assign`/`remove`, `alternate_stream_delete` (refuses default `::$DATA`), and `property_system_set` require `--dry-run` or `-y --allow-mutating --confirm-destructive`, and fail closed (`-32003`) in MCP default read-only mode.
+3. **Policy-Gated Filesystem Mutations (`8` Actions):** `bulk_file_time_apply`, `folder_time_update_apply`, `shortcuts_fix_target`, `shortcuts_delete` (`only_if_broken = true` default guard), `drive_letter_assign`/`remove`, `alternate_stream_delete` (refuses default `::$DATA`), and `property_system_set` require `--dry-run` or `-y --allow-mutating --confirm-destructive`, and fail closed (`-32003`) in MCP default read-only mode.
 4. **Tamper-Evident Exports (`guap-export`):** 7 deterministic formats + dual SHA-256/SHA-512 Merkle `CustodyManifest` archives.
 
 ---

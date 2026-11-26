@@ -7,7 +7,7 @@ flowchart LR
     CORE["fs2rust-core<br/>Provider/Action Registry, Policy Gates, Offline Routing"]
     SEARCH["fs2rust-search<br/>6 Search, Hash, Folder, Time & Shortcut Tools"]
     NTFS["fs2rust-ntfs<br/>11 Drives, Counters, ETW, SMART, ADS, Links, Props & USN Tools"]
-    DATA["fs2rust-data<br/>7 CSV, Diff, GetNir, EXIF, Codegen, HTML & Contacts Tools"]
+    DATA["fs2rust-data<br/>7 CSV, Diff, GuapQuery, EXIF, Codegen, HTML & Contacts Tools"]
     REP["fs2rust-report<br/>guap-export Bundle & Merkle Custody"]
     MCP["fs2rust-mcp<br/>32 MCP Endpoints (24 ro + 8 mut)"]
     CLI["fs2rust-cli<br/>CLI + Policy Dispatcher + GUI Launcher"]

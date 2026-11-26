@@ -11,7 +11,7 @@
     --format <FORMAT>      csv, tsv, json, jsonl, html, html-vertical, markdown (md) [default: markdown]
 -o, --export <EXPORT>      Write table output to file and compute SHA-256/512 custody hashes [alias: --output]
     --custody <CUSTODY>    Write SHA-256/SHA-512 Merkle CustodyManifest JSON to path
-    --filter <FILTER>      GetNir filter expression (e.g. "size_bytes > 100" or "filename ~ txt")
+    --filter <FILTER>      Tabular filter expression (e.g. "size_bytes > 100" or "filename ~ txt")
     --sort <SORT>          Sort column specification (e.g. "size_bytes:desc" or "~filename")
     --limit <LIMIT>        Maximum rows to display/export
     --offline              Use offline synthetic backends and sample fixtures
@@ -24,7 +24,7 @@
 
 - **`search`** (`6`): `files`, `bulk-time` (`bulk-change`), `folder-time`, `report` (`folders`), `shortcuts`, `hash`
 - **`ntfs`** (`11`): `drives`, `counters` (`disk-counters`), `file-watch` (`file-activity`), `folder-watch` (`folder-changes`), `access-err` (`file-errors`), `app-io`, `smart`, `ads`, `links`, `props`, `usn`
-- **`data`** (`7`): `csv`, `diff` (`compare`), `getnir`, `exif`, `codegen`, `html2text` (`html`), `addr`
+- **`data`** (`7`): `csv`, `diff` (`compare`), `query`, `exif`, `codegen`, `html2text` (`html`), `addr`
 - **`mcp`**: Run or inspect the JSON-RPC 2.0 (`2024-11-05`) `stdio` MCP server (`mcp --tools`)
 - **`gui`**: Launch the desktop GUI (`fs2rust-win32` native by default, or `--iced`)
 - **`action`**: Execute a registered mutating `ActionCommand` under policy gates
