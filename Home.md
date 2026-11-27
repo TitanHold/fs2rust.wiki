@@ -3,7 +3,7 @@
 Welcome to the official documentation hub for **`fs2rust` (`v0.1.0`)** — a **24-tool pure-Rust filesystem search, hashing & shortcut suite (`search`), NTFS/ADS/USN/SMART & ETW storage telemetry suite (`ntfs`), and structured CSV/diff/GuapQuery/EXIF/HTML/vCard data suite (`data`)**, exposing **32 policy-gated MCP endpoints (`24` read-only + `8` mutating actions)** alongside Dual Native GUIs (`fs2rust-win32` & `fs2rust-iced`).
 
 - **Repository:** <https://github.com/adpaolucci/fs2rust>
-- **Ecosystem Hub:** <https://fs2rust.guap.ca>
+- **Ecosystem Hub:** <https://guap.ca/fs2rust/>
 - **Current Version:** `0.1.0` (`Rust 2024 Edition`, 9 crates, integrated with `guap-kit`)
 - **License:** Apache-2.0
 
