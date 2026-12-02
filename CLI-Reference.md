@@ -25,7 +25,7 @@
 - **`search`** (`6`): `files`, `bulk-time` (`bulk-change`), `folder-time`, `report` (`folders`), `shortcuts`, `hash`
 - **`ntfs`** (`11`): `drives`, `counters` (`disk-counters`), `file-watch` (`file-activity`), `folder-watch` (`folder-changes`), `access-err` (`file-errors`), `app-io`, `smart`, `ads`, `links`, `props`, `usn`
 - **`data`** (`7`): `csv`, `diff` (`compare`), `query`, `exif`, `codegen`, `html2text` (`html`), `addr`
-- **`mcp`**: Run or inspect the JSON-RPC 2.0 (`2024-11-05`) `stdio` MCP server (`mcp --tools`)
+- **`mcp`**: Run or inspect the JSON-RPC 2.0 (`2024-11-05`) `stdio` MCP server (`mcp --tools`). For standalone MCP deployments with persistent `RollbackSnapshot` storage, invoke **`fs2rust-mcp`** directly with `--rollback-dir <PATH>` (alongside `--offline`, `--root <PATH>`, `--dry-run-only`, or `--allow-mutating`). Note `fs2rust search folder-time` omits unset `max_depth` fields from `folder_time_update_apply` dispatch payloads to match strict schema validation.
 - **`gui`**: Launch the desktop GUI (`fs2rust-win32` native by default, or `--iced`)
 - **`action`**: Execute a registered mutating `ActionCommand` under policy gates
 - **`list`** *(alias: `catalog`)*: List all 24 tools and 8 mutating actions across `search`, `ntfs`, and `data`
