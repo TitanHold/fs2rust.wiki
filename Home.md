@@ -1,5 +1,7 @@
 # `fs2rust` Project Wiki
 
+> **Status: Active Development — Not Ready for Public Use.** This project is under active pre-release development; APIs, CLI flags, schemas, and packaging may change without notice.
+
 Welcome to the official documentation hub for **`fs2rust` (`v0.1.0`)** — a **24-tool pure-Rust filesystem search, hashing & shortcut suite (`search`), NTFS/ADS/USN/SMART & ETW storage telemetry suite (`ntfs`), and structured CSV/diff/GuapQuery/EXIF/HTML/vCard data suite (`data`)**, exposing **32 policy-gated MCP endpoints (`24` read-only + `8` mutating actions)** alongside Dual Native GUIs (`fs2rust-win32` & `fs2rust-iced`).
 
 - **Repository:** <https://github.com/adpaolucci/fs2rust>
