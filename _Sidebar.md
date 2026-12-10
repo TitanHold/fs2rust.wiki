@@ -20,7 +20,7 @@
 ---
 
 ### Project Links
-- [Main Repository](https://github.com/adpaolucci/fs2rust)
+- [Main Repository](https://github.com/TitanHold/fs2rust)
 - [Project Hub (`guap.ca`)](https://guap.ca/fs2rust/)
-- [Releases & Checksums](https://github.com/adpaolucci/fs2rust/releases)
-- [Security Advisories](https://github.com/adpaolucci/fs2rust/security)
+- [Releases & Checksums](https://github.com/TitanHold/fs2rust/releases)
+- [Security Advisories](https://github.com/TitanHold/fs2rust/security)
