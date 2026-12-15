@@ -12,6 +12,16 @@ Welcome to the official documentation hub for **`fs2rust` (`v0.1.0`)** — a **2
 
 > **Platform Support:** Windows (`x86_64`) and Linux (`x86_64`). macOS is currently not supported for the time being.
 
+<!-- GUAP-ALPHA-START -->
+## v1 Alpha Pre-Release & Screenshots
+
+- **Initial v1 Alpha Release (`2026.12.15-6c03`)**: [FS2Rust v1 Alpha (2026.12.15-6c03)](https://github.com/TitanHold/fs2rust/releases/tag/2026.12.15-6c03) *(Windows `x86_64` static CRT + Linux `x86_64`; macOS not currently supported; Windows Sandbox verified `20/20`)*.
+
+| Native Win32 (`fs2rust-win32.exe`) | Cross-Platform Iced 0.14 (`fs2rust-iced`) |
+| :---: | :---: |
+| ![fs2rust Win32 GUI](https://raw.githubusercontent.com/TitanHold/fs2rust/main/docs/screenshots/fs2rust-win32.png) | ![fs2rust Iced GUI](https://raw.githubusercontent.com/TitanHold/fs2rust/main/docs/screenshots/fs2rust-iced.png) |
+<!-- GUAP-ALPHA-END -->
+
 ---
 
 ## Core Design Goals
