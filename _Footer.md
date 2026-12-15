@@ -1,1 +1,1 @@
-**fs2rust** (`v0.1.0`) • GUAP Ecosystem (`guap.ca`) • 9 Crates • 24 Tools • 32 MCP Endpoints • `guap-kit` Powered • Rust 2024 Edition • Apache-2.0 License • [Repository](https://github.com/TitanHold/fs2rust)
+**fs2rust** (`v0.1.0`, Alpha) • [guap.ca/fs2rust/](https://guap.ca/fs2rust/) • 9 Crates • 24 Tools • 32 MCP Tools • `guap-kit` Powered • Rust 2024 Edition (`1.89+`) • Apache-2.0 • [Repository](https://github.com/TitanHold/fs2rust) • [Security Policy](https://github.com/TitanHold/fs2rust/blob/main/SECURITY.md)
