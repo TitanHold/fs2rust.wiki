@@ -1,6 +1,6 @@
 # Building, Testing & CI/CD (`fs2rust`)
 
-Requires **Rust `1.89+`** (`edition = "2024"`) and sibling `../guap-kit` checkout:
+Requires **Rust `1.92+`** (`edition = "2024"`) and sibling `../guap-kit` checkout:
 
 ```powershell
 cargo fmt --all -- --check
